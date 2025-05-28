@@ -1,0 +1,12 @@
+# When you do a COPY inside a Dockerfile, the items on this list will be ignored.
+
+# Docker things
+Dockerfile
+.dockerignore
+
+# Git things
+.git
+
+# Node.JS and Next.JS things
+node_modules
+.next
