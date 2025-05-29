@@ -19,6 +19,9 @@
 FROM node:22-alpine AS base
 LABEL org.opencontainers.image.base.name="node:22-alpine"
 
+# Make sure the NPM in our base image is up-to-date
+RUN npm install -g npm
+
 # Set some image metadata!
 # NOTE: Some of the OCI labels are set automatically by the GitHub Actions workflow.
 #       For labes not set automatically, you'll need to set them both here
